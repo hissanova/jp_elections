@@ -77,26 +77,44 @@ with open(shuuinsen_stats, 'rb') as fp:
 df = df[4:]
 
 df = df.apply(lambda x: _delete_space(x) if type(x) is str else x)
-voting_rates = df.apply(
-    lambda x: [_delete_space(x.iloc[1]), x.iloc[7] / x.iloc[4]], axis=1)
+voting_rates = df.apply(lambda x: pd.Series(
+    [_delete_space(x.iloc[1]), x.iloc[7] / x.iloc[4]], index=['pref', 'rate']),
+                        axis=1)
 
 cmap, cfunc = get_cmap(cmap_key)
 
-voting_rates = dict(
-    map(lambda x: [x[0], cfunc(x[1])],
-        filter(lambda x: "計" not in x[0], voting_rates.values)))
+# voting_rates_filtered = filter(lambda x: "計" not in x[0], voting_rates.values)
+voting_rates_filtered = voting_rates.loc[
+    lambda df: df["pref"].apply(lambda x: x.count("計") == 0), :]
+
+
+def normalize(ser, max_, min_):
+    width = max_ - min_
+    return (ser - min_) / width
+
+
+rates = voting_rates_filtered["rate"]
+max_, min_ = rates.max(), rates.min()
+mean = 100 * rates.mean()
+
+voting_rates_filtered = pd.concat(
+    [voting_rates_filtered["pref"],
+     normalize(rates, max_, min_)], axis=1)
+
+voting_heat_map = dict(
+    map(lambda x: [x[0], cfunc(x[1])], voting_rates_filtered.values))
 
 fig, ax = plt.subplots(layout='constrained')
 
 ax.set_axis_off()
-fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(0, 100),
+fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(min_, max_),
                                    cmap=cmap),
              ax=ax,
              orientation='vertical',
              label='投票率')
 
 nth_election = 0
-plt.title(f"第{nth_election}回衆院選 県別投票率", size=20)
-pct = picture(voting_rates)  # numpy.ndarray
+plt.title(f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%", size=20)
+pct = picture(voting_heat_map)  # numpy.ndarray
 plt.imshow(pct)  # show graphics
 plt.savefig(f'{nth_election}th_election_map.png')  # save to PNG file
