@@ -1,12 +1,13 @@
 import argparse
-from colorsys import hsv_to_rgb
+from pathlib import Path
 
 import pandas as pd
 from japanmap import picture
 import matplotlib.pyplot as plt
 import matplotlib as mpl
-import japanize_matplotlib
 import seaborn as sns
+# import するだけで matplotlib で日本語がプロットできるようになる
+import japanize_matplotlib  # noqa F401
 
 shuuinsen_stats = "./resources/general_elections/000776965.xls"
 
@@ -42,12 +43,12 @@ header = [
 tuples = list(zip(*header))
 
 index = pd.MultiIndex.from_tuples(tuples)
-# print(index)
 
 
 def get_cmap(key):
     if key == "spectral":
-        key = "Spectral"
+        key = 'Spectral_r'
+
     _cmap = sns.color_palette(key, as_cmap=True)
 
     def _func(hue):
@@ -65,44 +66,62 @@ def parse_args():
     parser.add_argument('--cmap',
                         default="spectral",
                         choices=['spectral', 'magma', 'mako'],
-                        help="")
+                        help="colormap を指定します。")
+    parser.add_argument('--dont_normalize',
+                        action='store_true',
+                        help="colormap を正規化したくない時に指定します")
     return parser.parse_args()
 
 
 args = parse_args()
 cmap_key = args.cmap
+normalize = not args.dont_normalize
+
 with open(shuuinsen_stats, 'rb') as fp:
     df = pd.read_excel(fp, names=index)
 
 df = df[4:]
 
 df = df.apply(lambda x: _delete_space(x) if type(x) is str else x)
-voting_rates = df.apply(lambda x: pd.Series(
-    [_delete_space(x.iloc[1]), x.iloc[7] / x.iloc[4]], index=['pref', 'rate']),
-                        axis=1)
+
+voting_rates = df.apply(
+    lambda x: pd.Series(
+        [_delete_space(x.iloc[1]), x.iloc[7] / x.iloc[4]],
+        index=['pref', 'rate'],
+    ),
+    axis=1,
+)
 
 cmap, cfunc = get_cmap(cmap_key)
 
-# voting_rates_filtered = filter(lambda x: "計" not in x[0], voting_rates.values)
+# voting_rates_filtered = filter(lambda x: "計" not in x[0],voting_rates.values)
 voting_rates_filtered = voting_rates.loc[
     lambda df: df["pref"].apply(lambda x: x.count("計") == 0), :]
 
-
-def normalize(ser, max_, min_):
-    width = max_ - min_
-    return (ser - min_) / width
-
-
 rates = voting_rates_filtered["rate"]
-max_, min_ = rates.max(), rates.min()
 mean = 100 * rates.mean()
+
+if normalize:
+    max_, min_ = rates.max(), rates.min()
+
+    def _normalizer(series):
+        width = max_ - min_
+        return (series - min_) / width
+else:
+    max_, min_ = 0, 100
+
+    def _normalizer(series):
+        return series
+
 
 voting_rates_filtered = pd.concat(
     [voting_rates_filtered["pref"],
-     normalize(rates, max_, min_)], axis=1)
+     _normalizer(rates)],
+    axis=1,
+)
 
-voting_heat_map = dict(
-    map(lambda x: [x[0], cfunc(x[1])], voting_rates_filtered.values))
+voting_heat_map = dict([x[0], cfunc(x[1])]
+                       for x in voting_rates_filtered.values)
 
 fig, ax = plt.subplots(layout='constrained')
 
@@ -113,8 +132,11 @@ fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(min_, max_),
              orientation='vertical',
              label='投票率')
 
-nth_election = 0
+nth_election = 49
 plt.title(f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%", size=20)
 pct = picture(voting_heat_map)  # numpy.ndarray
 plt.imshow(pct)  # show graphics
-plt.savefig(f'{nth_election}th_election_map.png')  # save to PNG file
+output_dir = Path("outputs/")
+plt.savefig(
+    output_dir /
+    f'{nth_election}th_election_map_{cmap_key}.png')  # save to PNG file
