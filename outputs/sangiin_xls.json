@@ -1,0 +1,1853 @@
+{
+    "xls_list": {},
+    "参議院議員通常選挙結果調": {
+        "xls_list": {},
+        "参議院議員通常選挙　速報結果": {
+            "xls_list": {},
+            "第26回参議院議員通常選挙結果(4.7.10執行)": {
+                "xls_list": {
+                    "党派別男女別新前元別候補者数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000825819.xls",
+                    "都道府県別党派別新前元別候補者数（選挙区）": "https://www.soumu.go.jp/main_content/000825820.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）": "https://www.soumu.go.jp/main_content/000825821.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）（比較）": "https://www.soumu.go.jp/main_content/000825822.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）": "https://www.soumu.go.jp/main_content/000825823.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）（比較）": "https://www.soumu.go.jp/main_content/000825824.xls",
+                    "党派別男女別新前元別当選人数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000825825.xls",
+                    "都道府県別党派別新前元別当選人数（選挙区）": "https://www.soumu.go.jp/main_content/000825826.xls",
+                    "党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000825827.xls",
+                    "党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000825829.xls",
+                    "都道府県別党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000825832.xls",
+                    "都道府県別党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000825834.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（比例代表）": "https://www.soumu.go.jp/main_content/000825836.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（選挙区）": "https://www.soumu.go.jp/main_content/000825839.xls",
+                    "得票順党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000825840.xls",
+                    "党派別名簿登載者別得票数、当選人数（比例代表）": "https://www.soumu.go.jp/main_content/000825842.xls",
+                    "自由民主党": "https://www.soumu.go.jp/main_content/000825843.xls",
+                    "立憲民主党": "https://www.soumu.go.jp/main_content/000825849.xls",
+                    "日本維新の会": "https://www.soumu.go.jp/main_content/000825850.xls",
+                    "公明党": "https://www.soumu.go.jp/main_content/000825851.xls",
+                    "国民民主党": "https://www.soumu.go.jp/main_content/000825852.xls",
+                    "日本共産党": "https://www.soumu.go.jp/main_content/000825854.xls",
+                    "れいわ新選組": "https://www.soumu.go.jp/main_content/000825890.xls",
+                    "": "https://www.soumu.go.jp/main_content/000825855.xls",
+                    "社会民主党": "https://www.soumu.go.jp/main_content/000825856.xls",
+                    "NHK党": "https://www.soumu.go.jp/main_content/000825859.xls",
+                    "参政党": "https://www.soumu.go.jp/main_content/000825860.xls",
+                    "幸福実現党": "https://www.soumu.go.jp/main_content/000825863.xls",
+                    "ごぼうの党": "https://www.soumu.go.jp/main_content/000825866.xls",
+                    "日本第一党": "https://www.soumu.go.jp/main_content/000825868.xls",
+                    "新党くにもり": "https://www.soumu.go.jp/main_content/000825871.xls",
+                    "維新政党・新風": "https://www.soumu.go.jp/main_content/000825872.xls",
+                    "党派別議席配分表（比例代表）": "https://www.soumu.go.jp/main_content/000825873.xls",
+                    "18歳、19歳投票状況": "https://www.soumu.go.jp/main_content/000825878.xlsx"
+                },
+                "候補者別市区町村別得票数": {
+                    "xls_list": {},
+                    "北海道": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828379.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828381.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828382.xlsx"
+                        }
+                    },
+                    "青森県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828384.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828385.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828386.xlsx"
+                        }
+                    },
+                    "岩手県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828388.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828390.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828391.xlsx"
+                        }
+                    },
+                    "宮城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828393.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828394.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828395.xlsx"
+                        }
+                    },
+                    "秋田県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828398.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828399.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828400.xlsx"
+                        }
+                    },
+                    "山形県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828402.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828403.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828404.xlsx"
+                        }
+                    },
+                    "福島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828406.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828407.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828408.xlsx"
+                        }
+                    },
+                    "茨城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828410.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828411.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828412.xlsx"
+                        }
+                    },
+                    "栃木県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828417.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828418.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828419.xlsx"
+                        }
+                    },
+                    "群馬県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828421.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828422.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828423.xlsx"
+                        }
+                    },
+                    "埼玉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828436.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828437.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828438.xlsx"
+                        }
+                    },
+                    "千葉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828441.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828442.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828443.xlsx"
+                        }
+                    },
+                    "東京都": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828447.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828448.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828449.xlsx"
+                        }
+                    },
+                    "神奈川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828453.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828454.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828455.xlsx"
+                        }
+                    },
+                    "新潟県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828462.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828464.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828466.xlsx"
+                        }
+                    },
+                    "富山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828469.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828470.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828471.xlsx"
+                        }
+                    },
+                    "石川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828473.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828474.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828475.xlsx"
+                        }
+                    },
+                    "福井県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828477.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828478.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828479.xlsx"
+                        }
+                    },
+                    "山梨県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828483.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828484.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828485.xlsx"
+                        }
+                    },
+                    "長野県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828488.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828489.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828491.xlsx"
+                        }
+                    },
+                    "岐阜県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828506.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828507.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828508.xlsx"
+                        }
+                    },
+                    "静岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828511.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828512.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828513.xlsx"
+                        }
+                    },
+                    "愛知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828520.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828521.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828522.xlsx"
+                        }
+                    },
+                    "三重県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828528.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828529.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828530.xlsx"
+                        }
+                    },
+                    "滋賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828534.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828535.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828536.xlsx"
+                        }
+                    },
+                    "京都府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828539.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828541.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828542.xlsx"
+                        }
+                    },
+                    "大阪府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828544.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828545.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828546.xlsx"
+                        }
+                    },
+                    "兵庫県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828549.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828748.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828551.xlsx"
+                        }
+                    },
+                    "奈良県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828555.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828556.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828557.xlsx"
+                        }
+                    },
+                    "和歌山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828559.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828560.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828561.xlsx"
+                        }
+                    },
+                    "鳥取県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000828563.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828564.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828565.xlsx"
+                        }
+                    },
+                    "島根県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000828568.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828569.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828570.xlsx"
+                        }
+                    },
+                    "岡山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828577.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828578.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828579.xlsx"
+                        }
+                    },
+                    "広島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828583.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828584.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828585.xlsx"
+                        }
+                    },
+                    "山口県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828588.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828589.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828590.xlsx"
+                        }
+                    },
+                    "徳島県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000828592.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828593.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828594.xlsx"
+                        }
+                    },
+                    "香川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828599.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828600.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828601.xlsx"
+                        }
+                    },
+                    "愛媛県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828603.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828604.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828605.xlsx"
+                        }
+                    },
+                    "高知県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000828607.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828608.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828609.xlsx"
+                        }
+                    },
+                    "福岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828612.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828613.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828615.xlsx"
+                        }
+                    },
+                    "佐賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828617.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828618.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828619.xlsx"
+                        }
+                    },
+                    "長崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828621.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828622.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828623.xlsx"
+                        }
+                    },
+                    "熊本県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828625.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828626.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828749.xlsx"
+                        }
+                    },
+                    "大分県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828629.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828630.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828631.xlsx"
+                        }
+                    },
+                    "宮崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828633.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828634.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828635.xlsx"
+                        }
+                    },
+                    "鹿児島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828637.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828638.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828639.xlsx"
+                        }
+                    },
+                    "沖縄県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000828641.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000828642.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000828643.xlsx"
+                        }
+                    }
+                },
+                "比例代表党派別名簿登載者別選挙運動費用収支報告書要旨": {
+                    "xls_list": {}
+                }
+            },
+            "第25回参議院議員通常選挙結果(1.7.21執行)": {
+                "xls_list": {
+                    "党派別男女別新前元別候補者数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000636664.xls",
+                    "都道府県別党派別新前元別候補者数（選挙区）": "https://www.soumu.go.jp/main_content/000636665.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）": "https://www.soumu.go.jp/main_content/000636666.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）（比較）": "https://www.soumu.go.jp/main_content/000636667.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）": "https://www.soumu.go.jp/main_content/000636669.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）（比較）": "https://www.soumu.go.jp/main_content/000636670.xls",
+                    " 党派別男女別新前元別当選人数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000636671.xls",
+                    "都道府県別党派別新前元別当選人数（選挙区）": "https://www.soumu.go.jp/main_content/000636672.xls",
+                    "党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000636673.xls",
+                    "党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000636674.xls",
+                    "都道府県別党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000636675.xls",
+                    "都道府県別党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000636676.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（比例代表）": "https://www.soumu.go.jp/main_content/000636677.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（選挙区）": "https://www.soumu.go.jp/main_content/000636678.xls",
+                    "得票順党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000636679.xls",
+                    "党派別名簿登載者別得票数、当選人数（比例代表）": "https://www.soumu.go.jp/main_content/000636680.xls",
+                    "自由民主党": "https://www.soumu.go.jp/main_content/000636681.xls",
+                    "立憲民主党": "https://www.soumu.go.jp/main_content/000636682.xls",
+                    "国民民主党": "https://www.soumu.go.jp/main_content/000636683.xls",
+                    "公明党": "https://www.soumu.go.jp/main_content/000636684.xls",
+                    "日本維新の会": "https://www.soumu.go.jp/main_content/000636685.xls",
+                    "日本共産党": "https://www.soumu.go.jp/main_content/000636686.xls",
+                    "社会民主党": "https://www.soumu.go.jp/main_content/000636687.xls",
+                    "れいわ新選組": "https://www.soumu.go.jp/main_content/000636688.xls",
+                    "NHKから国民を守る党": "https://www.soumu.go.jp/main_content/000636689.xls",
+                    "オリーブの木": "https://www.soumu.go.jp/main_content/000636690.xls",
+                    "幸福実現党": "https://www.soumu.go.jp/main_content/000636691.xls",
+                    "労働の解放をめざす労働者党": "https://www.soumu.go.jp/main_content/000636692.xls",
+                    "安楽死制度を考える会": "https://www.soumu.go.jp/main_content/000636693.xls",
+                    "党派別議席配分表（比例代表）": "https://www.soumu.go.jp/main_content/000636695.xls",
+                    "候補者別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000640536.xls",
+                    "": "https://www.soumu.go.jp/main_content/000636696.xls",
+                    "18歳、19歳投票状況": "https://www.soumu.go.jp/main_content/000636697.xlsx",
+                    "年齢別投票者数調": "https://www.soumu.go.jp/main_content/000646405.xlsx"
+                },
+                "候補者別市区町村別得票数": {
+                    "xls_list": {},
+                    "北海道": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637555.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637556.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637557.xlsx"
+                        }
+                    },
+                    "青森県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637558.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637559.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637560.xlsx"
+                        }
+                    },
+                    "岩手県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637561.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637562.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637563.xlsx"
+                        }
+                    },
+                    "宮城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637564.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637565.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637566.xlsx"
+                        }
+                    },
+                    "秋田県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637567.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637568.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637569.xlsx"
+                        }
+                    },
+                    "山形県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637570.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637571.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637572.xlsx"
+                        }
+                    },
+                    "福島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637573.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637574.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637575.xlsx"
+                        }
+                    },
+                    "茨城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637576.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637577.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637578.xlsx"
+                        }
+                    },
+                    "栃木県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637579.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637580.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637581.xlsx"
+                        }
+                    },
+                    "群馬県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637582.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637583.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637584.xlsx"
+                        }
+                    },
+                    "埼玉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637585.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637586.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637587.xlsx"
+                        }
+                    },
+                    "千葉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637588.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637589.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637590.xlsx"
+                        }
+                    },
+                    "東京都": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637591.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637592.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637593.xlsx"
+                        }
+                    },
+                    "神奈川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637594.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637595.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637596.xlsx"
+                        }
+                    },
+                    "新潟県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637597.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637598.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637599.xlsx"
+                        }
+                    },
+                    "富山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637600.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637601.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637602.xlsx"
+                        }
+                    },
+                    "石川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637603.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637604.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637605.xlsx"
+                        }
+                    },
+                    "福井県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637606.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000638560.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637608.xlsx"
+                        }
+                    },
+                    "山梨県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637609.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637610.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637611.xlsx"
+                        }
+                    },
+                    "長野県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637612.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637613.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637614.xlsx"
+                        }
+                    },
+                    "岐阜県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637615.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637616.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637617.xlsx"
+                        }
+                    },
+                    "静岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637618.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637619.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637620.xlsx"
+                        }
+                    },
+                    "愛知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637621.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637622.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637623.xlsx"
+                        }
+                    },
+                    "三重県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637624.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637625.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637626.xlsx"
+                        }
+                    },
+                    "滋賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637627.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637628.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637629.xlsx"
+                        }
+                    },
+                    "京都府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637630.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637631.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637632.xlsx"
+                        }
+                    },
+                    "大阪府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637633.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637634.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637635.xlsx"
+                        }
+                    },
+                    "兵庫県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637636.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637637.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637638.xlsx"
+                        }
+                    },
+                    "奈良県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637639.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637640.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637641.xlsx"
+                        }
+                    },
+                    "和歌山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637642.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637643.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637644.xlsx"
+                        }
+                    },
+                    "鳥取県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000637645.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637646.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637647.xlsx"
+                        }
+                    },
+                    "島根県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000637648.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637649.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637650.xlsx"
+                        }
+                    },
+                    "岡山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637651.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637652.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637653.xlsx"
+                        }
+                    },
+                    "広島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637654.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637655.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637656.xlsx"
+                        }
+                    },
+                    "山口県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637657.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637658.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637659.xlsx"
+                        }
+                    },
+                    "徳島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637660.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637661.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637662.xlsx"
+                        }
+                    },
+                    "香川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637663.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637664.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637665.xlsx"
+                        }
+                    },
+                    "愛媛県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637666.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637667.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637668.xlsx"
+                        }
+                    },
+                    "高知県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000637669.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637670.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637671.xlsx"
+                        }
+                    },
+                    "福岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637672.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637673.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637674.xlsx"
+                        }
+                    },
+                    "佐賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637675.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637676.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637677.xlsx"
+                        }
+                    },
+                    "長崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637678.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637679.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637680.xlsx"
+                        }
+                    },
+                    "熊本県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637681.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637682.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637683.xlsx"
+                        }
+                    },
+                    "大分県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637684.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637685.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637686.xlsx"
+                        }
+                    },
+                    "宮崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637687.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637688.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637689.xlsx"
+                        }
+                    },
+                    "鹿児島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637690.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637691.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637692.xlsx"
+                        }
+                    },
+                    "沖縄県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000637693.xlsx",
+                            "政党別": "https://www.soumu.go.jp/main_content/000637694.xlsx",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000637695.xlsx"
+                        }
+                    }
+                },
+                "比例代表党派別名簿登載者別選挙運動費用収支報告書要旨": {
+                    "xls_list": {}
+                }
+            },
+            "第24回参議院議員通常選挙結果(28.7.10執行)": {
+                "xls_list": {
+                    "党派別男女別新前元別候補者数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000430600.xls",
+                    "都道府県別党派別新前元別候補者数（選挙区）": "https://www.soumu.go.jp/main_content/000430601.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）": "https://www.soumu.go.jp/main_content/000430602.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）（比較）": "https://www.soumu.go.jp/main_content/000430603.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）": "https://www.soumu.go.jp/main_content/000430604.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）（比較）": "https://www.soumu.go.jp/main_content/000430605.xls",
+                    "党派別男女別新前元別当選人数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000430606.xls",
+                    "都道府県別党派別新前元別当選人数（選挙区）": "https://www.soumu.go.jp/main_content/000430607.xls",
+                    "党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000430608.xls",
+                    "党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000430609.xls",
+                    "都道府県別党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000430610.xls",
+                    "都道府県別党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000430611.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（比例代表）": "https://www.soumu.go.jp/main_content/000430612.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（選挙区）": "https://www.soumu.go.jp/main_content/000430613.xls",
+                    "得票順党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000430614.xls",
+                    "党派別名簿登載者別得票数、当選人数（比例代表）": "https://www.soumu.go.jp/main_content/000430615.xls",
+                    "自由民主党": "https://www.soumu.go.jp/main_content/000430616.xls",
+                    "民進党": "https://www.soumu.go.jp/main_content/000430617.xls",
+                    "公明党": "https://www.soumu.go.jp/main_content/000430618.xls",
+                    "日本共産党": "https://www.soumu.go.jp/main_content/000430619.xls",
+                    "おおさか維新の会": "https://www.soumu.go.jp/main_content/000430620.xls",
+                    "社会民主党": "https://www.soumu.go.jp/main_content/000430621.xls",
+                    "生活の党と山本太郎となかまたち": "https://www.soumu.go.jp/main_content/000430622.xls",
+                    "日本のこころを大切にする党": "https://www.soumu.go.jp/main_content/000430623.xls",
+                    "新党改革": "https://www.soumu.go.jp/main_content/000430624.xls",
+                    "国民怒りの声": "https://www.soumu.go.jp/main_content/000430625.xls",
+                    "幸福実現党": "https://www.soumu.go.jp/main_content/000430626.xls",
+                    "支持政党なし": "https://www.soumu.go.jp/main_content/000430627.xls",
+                    "党派別議席配分表（比例代表）": "https://www.soumu.go.jp/main_content/000430628.xls",
+                    "18歳、19歳投票状況": "https://www.soumu.go.jp/main_content/000438058.xlsx",
+                    "年齢別投票状況": "https://www.soumu.go.jp/main_content/000438656.xlsx"
+                },
+                "候補者別市区町村別得票数": {
+                    "xls_list": {},
+                    "北海道": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433421.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433422.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433423.xls"
+                        }
+                    },
+                    "青森県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433424.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433425.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433426.xls"
+                        }
+                    },
+                    "岩手県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433427.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433428.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433429.xls"
+                        }
+                    },
+                    "宮城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433430.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433431.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433432.xls"
+                        }
+                    },
+                    "秋田県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433433.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433434.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433435.xls"
+                        }
+                    },
+                    "山形県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433436.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433437.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433438.xls"
+                        }
+                    },
+                    "福島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433439.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433440.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433441.xls"
+                        }
+                    },
+                    "茨城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433442.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433443.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433444.xls"
+                        }
+                    },
+                    "栃木県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433445.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433446.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433447.xls"
+                        }
+                    },
+                    "群馬県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433448.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433449.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433450.xls"
+                        }
+                    },
+                    "埼玉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433451.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433452.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433453.xls"
+                        }
+                    },
+                    "千葉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433454.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433455.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433456.xls"
+                        }
+                    },
+                    "東京都": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433457.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433458.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433459.xls"
+                        }
+                    },
+                    "神奈川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433460.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433461.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433462.xls"
+                        }
+                    },
+                    "新潟県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433463.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433464.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433465.xls"
+                        }
+                    },
+                    "富山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433466.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433467.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433468.xls"
+                        }
+                    },
+                    "石川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433469.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433470.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433471.xls"
+                        }
+                    },
+                    "福井県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433472.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433473.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433474.xls"
+                        }
+                    },
+                    "山梨県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433475.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433476.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433477.xls"
+                        }
+                    },
+                    "長野県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433478.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433479.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433480.xls"
+                        }
+                    },
+                    "岐阜県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433481.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433482.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433483.xls"
+                        }
+                    },
+                    "静岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433484.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433485.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433486.xls"
+                        }
+                    },
+                    "愛知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433487.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433488.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000436596.xls"
+                        }
+                    },
+                    "三重県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433490.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433491.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433492.xls"
+                        }
+                    },
+                    "滋賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433493.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433494.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433495.xls"
+                        }
+                    },
+                    "京都府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433496.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433497.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433498.xls"
+                        }
+                    },
+                    "大阪府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433499.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433500.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433501.xls"
+                        }
+                    },
+                    "兵庫県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433502.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433503.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433504.xls"
+                        }
+                    },
+                    "奈良県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433505.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433506.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433507.xls"
+                        }
+                    },
+                    "和歌山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433508.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433509.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433510.xls"
+                        }
+                    },
+                    "鳥取県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000433511.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433512.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433513.xls"
+                        }
+                    },
+                    "島根県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000433514.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433515.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433516.xls"
+                        }
+                    },
+                    "岡山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433517.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433518.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433519.xls"
+                        }
+                    },
+                    "広島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433520.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433521.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433522.xls"
+                        }
+                    },
+                    "山口県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433523.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433524.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433525.xls"
+                        }
+                    },
+                    "徳島県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000433526.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433527.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433528.xls"
+                        }
+                    },
+                    "香川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433529.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433530.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433531.xls"
+                        }
+                    },
+                    "愛媛県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433532.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433533.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433534.xls"
+                        }
+                    },
+                    "高知県": {
+                        "xls_list": {
+                            "合同選挙区": "https://www.soumu.go.jp/main_content/000433535.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433536.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433537.xls"
+                        }
+                    },
+                    "福岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433538.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433539.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433540.xls"
+                        }
+                    },
+                    "佐賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433541.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433542.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433543.xls"
+                        }
+                    },
+                    "長崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433544.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433545.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433546.xls"
+                        }
+                    },
+                    "熊本県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433547.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433548.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433549.xls"
+                        }
+                    },
+                    "大分県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433550.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433551.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433552.xls"
+                        }
+                    },
+                    "宮崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433553.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433554.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433555.xls"
+                        }
+                    },
+                    "鹿児島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433556.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433557.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433558.xls"
+                        }
+                    },
+                    "沖縄県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000433559.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000433560.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000433561.xls"
+                        }
+                    }
+                },
+                "比例代表党派別名簿登載者別選挙運動費用収支報告書要旨": {
+                    "xls_list": {}
+                }
+            },
+            "第23回参議院議員通常選挙結果(25.7.21執行)": {
+                "xls_list": {
+                    "党派別男女別新前元別候補者数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000244359.xls",
+                    "都道府県別党派別新前元別候補者数（選挙区）": "https://www.soumu.go.jp/main_content/000244360.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）": "https://www.soumu.go.jp/main_content/000244361.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）（比較）": "https://www.soumu.go.jp/main_content/000244362.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）": "https://www.soumu.go.jp/main_content/000244363.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）（比較）": "https://www.soumu.go.jp/main_content/000244364.xls",
+                    "党派別男女別新前元別当選人数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000244365.xls",
+                    "都道府県別党派別新前元別当選人数（選挙区）": "https://www.soumu.go.jp/main_content/000244366.xls",
+                    "党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000244367.xls",
+                    "党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000244368.xls",
+                    "都道府県別党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000244369.xls",
+                    "都道府県別党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000244370.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（比例代表）": "https://www.soumu.go.jp/main_content/000244371.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（選挙区）": "https://www.soumu.go.jp/main_content/000244372.xls",
+                    "得票順党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000244373.xls",
+                    "党派別名簿登載者別得票数、当選人数（比例代表）": "https://www.soumu.go.jp/main_content/000244374.xls",
+                    "自由民主党": "https://www.soumu.go.jp/main_content/000244376.xls",
+                    "民主党": "https://www.soumu.go.jp/main_content/000244377.xls",
+                    "日本維新の会": "https://www.soumu.go.jp/main_content/000244378.xls",
+                    "公明党": "https://www.soumu.go.jp/main_content/000244379.xls",
+                    "みんなの党": "https://www.soumu.go.jp/main_content/000244380.xls",
+                    "生活の党": "https://www.soumu.go.jp/main_content/000244381.xls",
+                    "日本共産党": "https://www.soumu.go.jp/main_content/000244382.xls",
+                    "社会民主党": "https://www.soumu.go.jp/main_content/000244383.xls",
+                    "みどりの風": "https://www.soumu.go.jp/main_content/000244384.xls",
+                    "新党大地": "https://www.soumu.go.jp/main_content/000244385.xls",
+                    "緑の党グリーンズジャパン": "https://www.soumu.go.jp/main_content/000244386.xls",
+                    "幸福実現党": "https://www.soumu.go.jp/main_content/000244387.xls",
+                    "党派別議席配分表（比例代表）": "https://www.soumu.go.jp/main_content/000244388.xls"
+                },
+                "候補者別市区町村別得票数": {
+                    "xls_list": {},
+                    "北海道": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250854.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250855.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250856.xls"
+                        }
+                    },
+                    "青森県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250857.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250858.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250859.xls"
+                        }
+                    },
+                    "岩手県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250860.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250861.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250862.xls"
+                        }
+                    },
+                    "宮城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250863.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250864.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250865.xls"
+                        }
+                    },
+                    "秋田県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250866.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250867.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250868.xls"
+                        }
+                    },
+                    "山形県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250869.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250870.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250871.xls"
+                        }
+                    },
+                    "福島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250872.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250873.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250874.xls"
+                        }
+                    },
+                    "茨城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250875.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250876.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250877.xls"
+                        }
+                    },
+                    "栃木県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250878.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250879.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250880.xls"
+                        }
+                    },
+                    "群馬県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250881.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250882.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250883.xls"
+                        }
+                    },
+                    "埼玉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250884.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250885.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250886.xls"
+                        }
+                    },
+                    "千葉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250887.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250888.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250889.xls"
+                        }
+                    },
+                    "東京都": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250890.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250891.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250892.xls"
+                        }
+                    },
+                    "神奈川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250893.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250894.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250895.xls"
+                        }
+                    },
+                    "新潟県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250896.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250897.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250898.xls"
+                        }
+                    },
+                    "富山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250899.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250900.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250901.xls"
+                        }
+                    },
+                    "石川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250902.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250903.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250904.xls"
+                        }
+                    },
+                    "福井県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250905.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250906.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250907.xls"
+                        }
+                    },
+                    "山梨県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250908.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250909.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250910.xls"
+                        }
+                    },
+                    "長野県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250911.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250912.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250913.xls"
+                        }
+                    },
+                    "岐阜県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250921.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250922.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250923.xls"
+                        }
+                    },
+                    "静岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250924.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250925.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250926.xls"
+                        }
+                    },
+                    "愛知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250927.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250928.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250929.xls"
+                        }
+                    },
+                    "三重県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250930.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250931.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250932.xls"
+                        }
+                    },
+                    "滋賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250933.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250934.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250935.xls"
+                        }
+                    },
+                    "京都府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250936.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250937.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250938.xls"
+                        }
+                    },
+                    "大阪府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250939.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250940.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250941.xls"
+                        }
+                    },
+                    "兵庫県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250942.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250943.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250944.xls"
+                        }
+                    },
+                    "奈良県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250945.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250946.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250947.xls"
+                        }
+                    },
+                    "和歌山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250948.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250949.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250950.xls"
+                        }
+                    },
+                    "鳥取県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250954.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250955.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250956.xls"
+                        }
+                    },
+                    "島根県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250957.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250958.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250959.xls"
+                        }
+                    },
+                    "岡山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250960.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250961.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250962.xls"
+                        }
+                    },
+                    "広島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250963.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250964.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250965.xls"
+                        }
+                    },
+                    "山口県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250966.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250967.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250968.xls"
+                        }
+                    },
+                    "徳島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250969.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250970.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250971.xls"
+                        }
+                    },
+                    "香川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250972.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250973.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250974.xls"
+                        }
+                    },
+                    "愛媛県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250975.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250976.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250977.xls"
+                        }
+                    },
+                    "高知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250978.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250979.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250980.xls"
+                        }
+                    },
+                    "福岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250981.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250982.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250983.xls"
+                        }
+                    },
+                    "佐賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250984.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250985.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250986.xls"
+                        }
+                    },
+                    "長崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250987.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250988.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250989.xls"
+                        }
+                    },
+                    "熊本県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250990.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250991.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250992.xls"
+                        }
+                    },
+                    "大分県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250993.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250994.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250995.xls"
+                        }
+                    },
+                    "宮崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250996.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000250997.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000250998.xls"
+                        }
+                    },
+                    "鹿児島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000250999.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000251000.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000251001.xls"
+                        }
+                    },
+                    "沖縄県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000251002.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000251003.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000251004.xls"
+                        }
+                    }
+                },
+                "比例代表党派別名簿登載者別選挙運動費用収支報告書要旨": {
+                    "xls_list": {}
+                }
+            },
+            "第22回参議院議員通常選挙結果（22.7.11執行）": {
+                "xls_list": {
+                    "党派別男女別新前元別候補者数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000074798.xls",
+                    "都道府県別党派別新前元別候補者数（選挙区）": "https://www.soumu.go.jp/main_content/000074799.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）": "https://www.soumu.go.jp/main_content/000074800.xls",
+                    "都道府県別有権者数、投票者数、投票率（比例代表）（比較）": "https://www.soumu.go.jp/main_content/000074801.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）": "https://www.soumu.go.jp/main_content/000074802.xls",
+                    "都道府県別有権者数、投票者数、投票率（選挙区）（比較）": "https://www.soumu.go.jp/main_content/000074804.xls",
+                    "党派別男女別新前元別当選人数（比例代表、選挙区）": "https://www.soumu.go.jp/main_content/000074805.xls",
+                    "都道府県別党派別新前元別当選人数（選挙区）": "https://www.soumu.go.jp/main_content/000074806.xls",
+                    "党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000074807.xls",
+                    "党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000074808.xls",
+                    "都道府県別党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000074810.xls",
+                    "都道府県別党派別得票数（選挙区）": "https://www.soumu.go.jp/main_content/000074811.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（比例代表）": "https://www.soumu.go.jp/main_content/000074812.xls",
+                    "都道府県別投票総数、有効投票数、無効投票数（選挙区）": "https://www.soumu.go.jp/main_content/000074813.xls",
+                    "得票順党派別得票数（比例代表）": "https://www.soumu.go.jp/main_content/000074814.xls",
+                    "党派別名簿登載者別得票数、当選人数（比例代表）": "https://www.soumu.go.jp/main_content/000074815.xls",
+                    "民主党": "https://www.soumu.go.jp/main_content/000074818.xls",
+                    "自由民主党": "https://www.soumu.go.jp/main_content/000074819.xls",
+                    "公明党": "https://www.soumu.go.jp/main_content/000074820.xls",
+                    "日本共産党": "https://www.soumu.go.jp/main_content/000074821.xls",
+                    "社会民主党": "https://www.soumu.go.jp/main_content/000074822.xls",
+                    "国民新党": "https://www.soumu.go.jp/main_content/000074823.xls",
+                    "みんなの党": "https://www.soumu.go.jp/main_content/000074824.xls",
+                    "新党改革": "https://www.soumu.go.jp/main_content/000074825.xls",
+                    "たちあがれ日本": "https://www.soumu.go.jp/main_content/000074826.xls",
+                    "幸福実現党": "https://www.soumu.go.jp/main_content/000074827.xls",
+                    "女性党": "https://www.soumu.go.jp/main_content/000074828.xls",
+                    "日本創新党": "https://www.soumu.go.jp/main_content/000074829.xls",
+                    "党派別議席配分表（比例代表）": "https://www.soumu.go.jp/main_content/000074816.xls"
+                },
+                "候補者別市区町村別得票数": {
+                    "xls_list": {},
+                    "北海道": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075817.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075818.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075819.xls"
+                        }
+                    },
+                    "青森県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075820.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075821.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075822.xls"
+                        }
+                    },
+                    "岩手県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075824.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075825.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075826.xls"
+                        }
+                    },
+                    "宮城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075827.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075828.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075829.xls"
+                        }
+                    },
+                    "秋田県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075831.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075832.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075834.xls"
+                        }
+                    },
+                    "山形県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075835.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075836.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075838.xls"
+                        }
+                    },
+                    "福島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075839.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075840.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075841.xls"
+                        }
+                    },
+                    "茨城県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075842.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075844.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075845.xls"
+                        }
+                    },
+                    "栃木県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075846.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075847.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075848.xls"
+                        }
+                    },
+                    "群馬県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075998.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075999.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000076000.xls"
+                        }
+                    },
+                    "埼玉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075852.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075853.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075854.xls"
+                        }
+                    },
+                    "千葉県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075857.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075858.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075859.xls"
+                        }
+                    },
+                    "東京都": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075860.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075862.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075863.xls"
+                        }
+                    },
+                    "神奈川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075864.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075865.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075866.xls"
+                        }
+                    },
+                    "新潟県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075867.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075868.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075870.xls"
+                        }
+                    },
+                    "富山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075871.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075872.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075873.xls"
+                        }
+                    },
+                    "石川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075874.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075875.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075876.xls"
+                        }
+                    },
+                    "福井県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075877.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075878.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075879.xls"
+                        }
+                    },
+                    "山梨県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075880.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075881.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075882.xls"
+                        }
+                    },
+                    "長野県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075883.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075884.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075885.xls"
+                        }
+                    },
+                    "岐阜県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075886.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075887.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075888.xls"
+                        }
+                    },
+                    "静岡県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075889.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075890.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075891.xls"
+                        }
+                    },
+                    "愛知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075892.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075893.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075894.xls"
+                        }
+                    },
+                    "三重県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075895.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075896.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075897.xls"
+                        }
+                    },
+                    "滋賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075898.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075899.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075900.xls"
+                        }
+                    },
+                    "京都府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075901.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075902.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075903.xls"
+                        }
+                    },
+                    "大阪府": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075904.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075905.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075906.xls"
+                        }
+                    },
+                    "兵庫県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075907.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075908.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075909.xls"
+                        }
+                    },
+                    "奈良県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075910.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075911.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075912.xls"
+                        }
+                    },
+                    "和歌山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075913.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075914.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075915.xls"
+                        }
+                    },
+                    "鳥取県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075916.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075917.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075918.xls"
+                        }
+                    },
+                    "島根県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075919.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075920.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075921.xls"
+                        }
+                    },
+                    "岡山県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075922.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075923.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075924.xls"
+                        }
+                    },
+                    "広島県": {
+                        "xls_list": {}
+                    },
+                    "山口県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075928.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075929.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075930.xls"
+                        }
+                    },
+                    "徳島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075931.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075932.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075933.xls"
+                        }
+                    },
+                    "香川県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075934.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075935.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075936.xls"
+                        }
+                    },
+                    "愛媛県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075937.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075938.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075939.xls"
+                        }
+                    },
+                    "高知県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075940.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075941.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075942.xls"
+                        }
+                    },
+                    "福岡県": {
+                        "xls_list": {}
+                    },
+                    "佐賀県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075946.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075947.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075949.xls"
+                        }
+                    },
+                    "長崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075950.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075951.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075952.xls"
+                        }
+                    },
+                    "熊本県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075958.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075959.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075960.xls"
+                        }
+                    },
+                    "大分県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075961.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075962.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075967.xls"
+                        }
+                    },
+                    "宮崎県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075968.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075969.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075970.xls"
+                        }
+                    },
+                    "鹿児島県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075972.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075973.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075974.xls"
+                        }
+                    },
+                    "沖縄県": {
+                        "xls_list": {
+                            "選挙区": "https://www.soumu.go.jp/main_content/000075975.xls",
+                            "政党別": "https://www.soumu.go.jp/main_content/000075976.xls",
+                            "候補者別": "https://www.soumu.go.jp/main_content/000075977.xls"
+                        }
+                    }
+                }
+            },
+            "第21回参議院議員通常選挙結果（19.7.29執行）": {
+                "xls_list": {}
+            }
+        }
+    }
+}

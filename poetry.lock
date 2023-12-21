@@ -762,7 +762,7 @@ testing = ["pytest (>=6)", "pytest-checkdocs (>=2.4)", "pytest-cov", "pytest-ena
 [metadata]
 lock-version = "1.1"
 python-versions = "^3.10"
-content-hash = "7fc58f4714d317ab6de55be2d7a238a673180ed77c9282b372c8c9ce52006c7a"
+content-hash = "a4620a59130307c0c545c5e4437a5c89d86162118a3841fde849ccbf53ff5b30"
 
 [metadata.files]
 asttokens = [

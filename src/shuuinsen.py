@@ -140,3 +140,32 @@ output_dir = Path("outputs/")
 plt.savefig(
     output_dir /
     f'{nth_election}th_election_map_{cmap_key}.png')  # save to PNG file
+
+# sns.set_theme(style="whitegrid")
+
+# Initialize the matplotlib figure
+f, ax = plt.subplots(figsize=(4, 7.5))
+plt.grid(axis='x', color='0.80')
+
+voting_rates_filtered = pd.concat(
+    [voting_rates_filtered["pref"], 100 * rates],
+    axis=1,
+)
+
+voting_rates_filtered = voting_rates_filtered.sort_values("rate",
+                                                          ascending=False)
+# Plot the total crashes
+sns.set_color_codes("pastel")
+sns.barplot(
+    x="rate",
+    y="pref",
+    data=voting_rates_filtered,
+)
+
+# Add a legend and informative axis label
+ax.set(xlim=(0, voting_rates_filtered["rate"].iloc[0]),
+       ylabel="都道府県",
+       xlabel="投票率(%)")
+sns.despine(left=True, bottom=True)
+plt.title(f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%", size=20)
+plt.savefig(output_dir / 'example.png')  # save to PNG file

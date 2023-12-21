@@ -4,11 +4,14 @@ from bs4 import BeautifulSoup
 import re
 import json
 
+import click
+
 soumu_root_url = ("https://www.soumu.go.jp")
 
 
 def get_links(
         page_url,
+        election_type,
         pages=set(),
         link_text=(),
         depth=1,
@@ -37,7 +40,7 @@ def get_links(
                     (link.get_text(), urljoin(soumu_root_url, new_xls)))
     # print(f"Fetched xls in {link_text}: ", xls_list)
     return_obj["xls_list"] = dict(xls_list)
-    href_regex = re.compile(r'.*/shugiin.*')
+    href_regex = re.compile(f'.*/{election_type}.*')
     string_regex = re.compile(r'[^もどる]')
     for link in bs.find_all('a', href=href_regex, string=string_regex):
         if 'href' in link.attrs:
@@ -52,6 +55,7 @@ def get_links(
                 else:
                     return_obj[link.get_text()] = get_links(
                         new_page,
+                        election_type,
                         pages=pages,
                         depth=depth + 1,
                         max_depth=max_depth,
@@ -60,10 +64,43 @@ def get_links(
     return return_obj
 
 
-with open("outputs/shuingiin_xls.json", 'w') as shuingiin_xls_fp:
-    json.dump(
-        get_links('senkyo/senkyo_s/data/shugiin/ichiran.html'),
-        shuingiin_xls_fp,
-        ensure_ascii=False,
-        indent=4,
-    )
+@click.group()
+def cli():
+    """
+    """
+    pass
+
+
+@click.command()
+@click.argument(
+    'election_type',
+    type=click.Choice(['shugiin', 'sangiin'], case_sensitive=True),
+)
+@click.option(
+    "--max-depth",
+    default=None,
+)
+@click.confirmation_option(prompt='Are you sure you want to execute?')
+def map_xls(election_type, max_depth):
+    """
+    Args:
+      type: 選挙の種類を指定します。
+    """
+
+    with open(f"outputs/{election_type}_xls.json", 'w') as xls_map_fp:
+        json.dump(
+            get_links(
+                f'senkyo/senkyo_s/data/{election_type}/ichiran.html',
+                election_type,
+                max_depth=max_depth,
+            ),
+            xls_map_fp,
+            ensure_ascii=False,
+            indent=4,
+        )
+
+
+cli.add_command(map_xls)
+
+if __name__ == '__main__':
+    cli()
