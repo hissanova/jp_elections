@@ -4,18 +4,22 @@ import json
 from urllib.request import urlretrieve
 import os
 import re
+from typing import Tuple, Optional
+from itertools import zip_longest
+import datetime
 
 import pandas as pd
 from japanmap import picture
 import matplotlib.pyplot as plt
 import matplotlib as mpl
 import seaborn as sns
+import numpy as np
 # import するだけで matplotlib で日本語がプロットできるようになる
 import japanize_matplotlib  # noqa F401
 
 shuuinsen_voter_stats_key = "都道府県別有権者数、投票者数（比例代表）"
 
-shuuinsen_stats = {}
+shuuinsen_stats = []
 
 with open("./outputs/shuingiin_xls.json", 'r') as json_path:
     shugiin_xls_map = json.load(json_path)
@@ -42,10 +46,39 @@ with open("./outputs/shuingiin_xls.json", 'r') as json_path:
             data = {}
             data["url"] = shuuinsen_voter_stats
             data["path"] = target_path
-            data["nth"] = re.findall(r'第(\d\d)回', election)[0]
-            shuuinsen_stats["/".join([election,
-                                      shuuinsen_voter_stats_key])] = data
+            data["nth"] = int(re.findall(r'第(\d\d)回', election)[0])
+            # data["date"] = tuple(
+            #     int(s) for s in re.findall(r'(\d?\d)\.(\d?\d)\.(\d?\d)執行',
+            #                                election)[0])
+            data["election"] = "/".join([election, shuuinsen_voter_stats_key])
+            shuuinsen_stats.append(data)
+shuuinsen_stats = sorted(shuuinsen_stats, key=lambda d: d["nth"])
 print(shuuinsen_stats)
+# print({d['nth']: d['date'] for d in shuuinsen_stats})
+
+nth2date_dic = {
+    45: {
+        'western': datetime.date(1988 + 21, 8, 30),
+        'japanese': 'H21'
+    },
+    46: {
+        'western': datetime.date(1988 + 24, 12, 16),
+        'japanese': 'H24'
+    },
+    47: {
+        'western': datetime.date(1988 + 26, 12, 14),
+        'japanese': 'H26'
+    },
+    48: {
+        'western': datetime.date(1988 + 29, 10, 22),
+        'japanese': 'H29'
+    },
+    49: {
+        'western': datetime.date(2018 + 3, 10, 31),
+        'japanese': 'R3'
+    },
+}
+print(nth2date_dic)
 
 header = [
     [
@@ -111,11 +144,30 @@ def parse_args():
 
 args = parse_args()
 cmap_key = args.cmap
+cmap, cfunc = get_cmap(cmap_key)
 normalize = not args.dont_normalize
 
-for election, data in shuuinsen_stats.items():
+
+def _get_normalizer(range_: Optional[Tuple[float, float]]):
+    if range_:
+        max_, min_ = range_[0], range_[1]
+
+        def _normalizer(series):
+            width = max_ - min_
+            return (series - min_) / width
+    else:
+        max_, min_ = 0, 100
+
+        def _normalizer(series):
+            return series
+
+    return max_, min_, _normalizer
+
+
+maxs = []
+mins = []
+for data in shuuinsen_stats:
     shuuinsen_voter_stat = data["path"]
-    nth_election = data["nth"]
     with open(shuuinsen_voter_stat, 'rb') as fp:
         df = pd.read_excel(fp, names=index)
 
@@ -131,80 +183,117 @@ for election, data in shuuinsen_stats.items():
         axis=1,
     )
 
-    cmap, cfunc = get_cmap(cmap_key)
-
     # voting_rates_filtered = filter(lambda x: "計" not in x[0],voting_rates.values)
     voting_rates_filtered = voting_rates.loc[
         lambda df: df["pref"].apply(lambda x: x.count("計") == 0), :]
-
+    data["voting_rate"] = voting_rates_filtered
     rates = voting_rates_filtered["rate"]
-    mean = 100 * rates.mean()
+    maxs.append(rates.max())
+    mins.append(rates.min())
 
-    if normalize:
-        max_, min_ = rates.max(), rates.min()
+global_max = np.max(maxs)
+global_min = np.min(mins)
+print(global_max, global_min)
+min_, max_, _normalizer = _get_normalizer((global_max, global_min))
+print(min_, max_, _normalizer)
 
-        def _normalizer(series):
-            width = max_ - min_
-            return (series - min_) / width
-    else:
-        max_, min_ = 0, 100
-
-        def _normalizer(series):
-            return series
-
-    voting_rates_filtered = pd.concat(
-        [voting_rates_filtered["pref"],
-         _normalizer(rates)],
-        axis=1,
-    )
-
-    voting_heat_map = dict([x[0], cfunc(x[1])]
-                           for x in voting_rates_filtered.values)
-
-    fig, ax = plt.subplots(layout='constrained')
-
+# Plotting
+cm = 1 / 2.54  # centimeters in inches
+fig, axs = plt.subplots(2, 3, figsize=(20 * cm, 20 * cm), layout='constrained')
+fig.suptitle("衆院議員総選挙 都道府県別投票率", size=20)
+axs = [a for axs_ in axs for a in axs_]
+for i, (data, ax) in enumerate(zip_longest(shuuinsen_stats, axs)):
+    # row, column = i // 3, i % 3
+    # ax = axs[row, column]
     ax.set_axis_off()
-    fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(min_, max_),
-                                       cmap=cmap),
-                 ax=ax,
-                 orientation='vertical',
-                 label='投票率')
+    # ax.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(min_, max_),
+    #                                   cmap=cmap),
+    #             ax=ax,
+    #             orientation='vertical',
+    #             label='投票率')
+    if data:
+        nth_election = data["nth"]
+        voting_rates_filtered = data["voting_rate"]
+        rates = voting_rates_filtered["rate"]
+        mean = 100 * rates.mean()
 
-    plt.title(f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%", size=20)
-    pct = picture(voting_heat_map)  # numpy.ndarray
-    plt.imshow(pct)  # show graphics
-    output_dir = Path("outputs/")
-    plt.savefig(
-        output_dir /
-        f'{nth_election}th_election_map_{cmap_key}.png')  # save to PNG file
+        # min_, max_, _normalizer = _get_normalizer((
+        #     rates.max(), rates.min()) if normalize else None)
+        voting_rates_filtered = pd.concat(
+            [voting_rates_filtered["pref"],
+             _normalizer(rates)],
+            axis=1,
+        )
 
-    # sns.set_theme(style="whitegrid")
+        voting_heat_map = dict([x[0], cfunc(x[1])]
+                               for x in voting_rates_filtered.values)
+        date = nth2date_dic[data['nth']]
+        wes_date = date['western'].isoformat()  # type: ignore
+        jap_year = date['japanese']
 
-    # Initialize the matplotlib figure
-    f, ax = plt.subplots(figsize=(4, 7.5))
-    plt.grid(axis='x', color='0.80')
+        title = f"第{nth_election}回:平均 {mean:.2f}%\n{wes_date}({jap_year})"
+        ax.set_title(title, size=15)
+        pct = picture(voting_heat_map)  # numpy.ndarray
+        ax.imshow(pct)  # show graphics
+output_dir = Path("outputs/")
+plt.savefig(output_dir / f'election_map_{cmap_key}.png')  # save to PNG file
 
-    voting_rates_filtered = pd.concat(
-        [voting_rates_filtered["pref"], 100 * rates],
-        axis=1,
-    )
+# nth_election = data["nth"]
+# rates = voting_rates_filtered["rate"]
+# mean = 100 * rates.mean()
 
-    voting_rates_filtered = voting_rates_filtered.sort_values("rate",
-                                                              ascending=False)
-    # Plot the total crashes
-    sns.set_color_codes("pastel")
-    sns.barplot(
-        x="rate",
-        y="pref",
-        data=voting_rates_filtered,
-    )
+# min_, max_, _normalizer = _get_normalizer((
+#     rates.max(), rates.min()) if normalize else None)
+# voting_rates_filtered = pd.concat(
+#     [voting_rates_filtered["pref"],
+#      _normalizer(rates)],
+#     axis=1,
+# )
 
-    # Add a legend and informative axis label
-    ax.set(xlim=(0, voting_rates_filtered["rate"].iloc[0]),
-           ylabel="都道府県",
-           xlabel="投票率(%)")
-    sns.despine(left=True, bottom=True)
-    plt.title(f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%", size=20)
-    plt.savefig(
-        output_dir /
-        f'{nth_election}th_election_rate_ranking.png')  # save to PNG file
+# voting_heat_map = dict([x[0], cfunc(x[1])]
+#                        for x in voting_rates_filtered.values)
+
+# ax.set_axis_off()
+# fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(min_, max_),
+#                                    cmap=cmap),
+#              ax=ax,
+#              orientation='vertical',
+#              label='投票率')
+
+# title = f"第{nth_election}回衆院選 県別投票率\n平均投票率:{mean:.2f}%"
+# plt.title(title, size=20)
+# pct = picture(voting_heat_map)  # numpy.ndarray
+# plt.imshow(pct)  # show graphics
+# output_dir = Path("outputs/")
+# plt.savefig(
+#     output_dir /
+#     f'{nth_election}th_election_map_{cmap_key}.png')  # save to PNG file
+
+# # Initialize the matplotlib figure
+# f, ax = plt.subplots(figsize=(4, 7.5))
+# plt.grid(axis='x', color='0.80')
+
+# voting_rates_filtered = pd.concat(
+#     [voting_rates_filtered["pref"], 100 * rates],
+#     axis=1,
+# )
+
+# voting_rates_filtered = voting_rates_filtered.sort_values("rate",
+#                                                           ascending=False)
+# # Plot the total crashes
+# sns.set_color_codes("pastel")
+# sns.barplot(
+#     x="rate",
+#     y="pref",
+#     data=voting_rates_filtered,
+# )
+
+# # Add a legend and informative axis label
+# ax.set(xlim=(0, voting_rates_filtered["rate"].iloc[0]),
+#        ylabel="都道府県",
+#        xlabel="投票率(%)")
+# sns.despine(left=True, bottom=True)
+# plt.title(title, size=20)
+# plt.savefig(
+#     output_dir /
+#     f'{nth_election}th_election_rate_ranking.png')  # save to PNG file
