@@ -27,7 +27,8 @@ shuuinsen_voter_stats_key = "都道府県別有権者数、投票者数（比例
 
 shuuinsen_stats = []
 
-with open("./outputs/shuingiin_xls.json", 'r') as json_path:
+with open("./resources/general_elections/shuingiin_xls.json",
+          'r') as json_path:
     shugiin_xls_map = json.load(json_path)
     shugiin_xls_map = shugiin_xls_map["衆議院議員総選挙・最高裁判所裁判官国民審査結果調"]
     shugiin_xls_map = shugiin_xls_map["衆議院議員総選挙・最高裁判所裁判官国民審査　結果調"]
@@ -158,8 +159,8 @@ def _delete_space(string: str) -> str:
               type=click.Choice(['spectral', 'magma', 'mako']),
               help="colormap を指定します。")
 @click.option('--normalizer',
-              default='years',
-              type=click.Choice(['years', 'each']),
+              default='global',
+              type=click.Choice(['global', 'each']),
               help="colormap 正規化のタイプを選びます")
 def choropleth(cmap_key, normalizer):
     """ 衆院議員総選挙の都道府県別投票率を地図上にプロットします
@@ -199,7 +200,7 @@ def choropleth(cmap_key, normalizer):
                             figsize=(20 * cm, 20 * cm),
                             layout='constrained')
     fig.suptitle("衆院議員総選挙（比例） 都道府県別投票率", size=20)
-    if normalizer == 'years':
+    if normalizer == 'global':
         global_max = np.max(maxs)
         global_min = np.min(mins)
         # print(global_max, global_min)
