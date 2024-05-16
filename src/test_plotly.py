@@ -4,7 +4,7 @@ from datetime import datetime
 
 import pandas as pd
 from geojson_rewind import rewind
-import plotly.express as px
+# import plotly.express as px
 import plotly.graph_objects as go
 from plotly.offline import plot
 
@@ -56,6 +56,7 @@ layout = go.Layout(margin={"r": 0, "t": 50, "l": 0, "b": 0}, )
 fig = go.Figure(layout=layout)
 
 buttons = []
+nums = []
 for i, election_stats in enumerate(shuuinsen_stats):
     visible = False
     if i == 0:
@@ -66,8 +67,10 @@ for i, election_stats in enumerate(shuuinsen_stats):
 
     date = datetime.fromisoformat(election_stats['date']['western'])
     date_str = f"{date.year}年({election_stats['date']['japanese']}){date.month}月{date.day}日 執行"
-    df['text'] = df['pref'] + '<br>' + f"第{election_stats['nth']}回:" + df[
-        'rate'].apply(lambda x: f"{x}%")
+    nth = election_stats['nth']
+    nums.append(nth)
+    df['text'] = df['pref'] + '<br>' + f"第{nth}回:" + df['rate'].apply(
+        lambda x: f"{x}%")
 
     fig.add_trace(
         go.Choropleth(
@@ -83,7 +86,7 @@ for i, election_stats in enumerate(shuuinsen_stats):
             hoverinfo='text',
             visible=visible,
         ))
-    text = f"第{election_stats['nth']}回衆議院議員総選挙<br>" + date_str
+    text = f"第{nth}回衆議院議員総選挙<br>" + date_str
     mask = [False] * len(shuuinsen_stats)
     mask[i] = True
     buttons.append(
@@ -107,6 +110,15 @@ fig.layout.update(updatemenus=[
         buttons=buttons,
     )
 ])
+fig.update_layout(
+    title_text=f"衆議院議員総選挙 投票率相対ヒートマップ<br>年代別(第{nums[0]}〜{nums[-1]}回)・都道府県別",
+    margin={
+        "r": 0,
+        "t": 50,
+        "l": 0,
+        "b": 0
+    },
+)
 fig.update_geos(fitbounds="locations", visible=False)
 
 # fig.show()
@@ -114,23 +126,3 @@ fig.update_geos(fitbounds="locations", visible=False)
 embed_string = plot(fig, output_type='div', include_plotlyjs='cdn')
 with open("outputs/test_plotly.html", 'w') as fp:
     fp.write(embed_string)
-
-# with urlopen(
-#         'https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties-fips.json'
-# ) as response:
-#     counties = json.load(response)
-
-# df = pd.read_csv(
-#     "https://raw.githubusercontent.com/plotly/datasets/master/fips-unemp-16.csv",
-#     dtype={"fips": str})
-
-# fig = px.choropleth(
-#     df,
-#     geojson=districts,
-#     locations='fips',
-#     color='unemp',
-#     color_continuous_scale="Viridis",
-#     range_color=(0, 12),
-#     scope="asia",
-#     # labels={'unemp': 'unemployment rate'},
-# )
