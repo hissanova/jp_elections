@@ -3,19 +3,19 @@ import json
 from urllib.request import urlretrieve
 import os
 import re
-from typing import NamedTuple, Tuple, Optional
-from itertools import zip_longest
+from typing import NamedTuple
+# from itertools import zip_longest
 import datetime
 
 import pandas as pd
-from japanmap import picture
-import matplotlib.pyplot as plt
-import matplotlib as mpl
-import seaborn as sns
-import numpy as np
-# import するだけで matplotlib で日本語がプロットできるようになる
+# from japanmap import picture
+# import matplotlib.pyplot as plt
+# import matplotlib as mpl
+# import seaborn as sns
+# import numpy as np
+# # import するだけで matplotlib で日本語がプロットできるようになる
 import japanize_matplotlib  # noqa F401
-import click
+# import click
 
 
 class Range(NamedTuple):
